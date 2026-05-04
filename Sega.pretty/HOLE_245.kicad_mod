@@ -1,0 +1,12 @@
+(footprint "HOLE_245" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "@HOLE0" (at 0 0) (layer "F.SilkS") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp a7988435-f9fc-4209-ba9b-867a82900caa)
+  )
+  (fp_text value "" (at 0 0) (layer "F.SilkS") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 84f002fe-57ab-4ddd-8b12-460b033516f4)
+  )
+  (pad "" np_thru_hole circle (at 0 0) (size 6.223 6.223) (drill 6.223) (layers "*.Cu" "*.Mask") (tstamp 50a1c0c0-618c-46a7-ac0b-2b5c86a47093))
+)
