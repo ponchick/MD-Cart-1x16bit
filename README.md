@@ -6,7 +6,7 @@ Russian version: [`README.ru.md`](README.ru.md)
 
 ## ICs
 
-The board takes one ROM in **TSOP-48** or **DIP-42**; footprints **U1** and **U2** match those packages respectively. **Populate only one of them.**
+The board takes one ROM in **TSOP-48** or **DIP-40/DIP-42**; footprints **U1** and **U2** match those packages respectively. **Populate only one of them.**
 
 The schematic shows these examples:
 
